@@ -1,1 +1,1 @@
-Some issues with github did not allow me to upload files from my laptop but was fine with the college computers. Submitted the link to moodle while trying to fix issues with my laptop, some changes may come before the deadline
+Some issues with github did not allow me to upload files from my laptop but was fine with the college computers. Submitted the link to moodle while trying to fix issues with my laptop, some changes may come before the deadline.
